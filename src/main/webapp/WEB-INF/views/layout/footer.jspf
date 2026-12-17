@@ -1,0 +1,117 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<footer class="portal-footer" role="contentinfo">
+  &copy; 2026 Kallu Vaishnavi. All Rights Reserved.
+</footer>
+
+<c:if test="${not empty sessionScope.loggedInAdmin}">
+  <nav class="mobile-bottom-nav" aria-label="Mobile Quick Navigation">
+    <a href="${pageContext.request.contextPath}/dashboard" class="mobile-bottom-link ${activeNav eq 'dashboard' ? 'active' : ''}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/>
+        <rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>
+      </svg>
+      <span>Home</span>
+    </a>
+    <a href="${pageContext.request.contextPath}/customers" class="mobile-bottom-link ${activeNav eq 'customers' ? 'active' : ''}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+      </svg>
+      <span>Customers</span>
+    </a>
+    <button type="button" class="mobile-bottom-link" data-open-command="true" aria-label="Open Quick Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <span>Search</span>
+    </button>
+    <a href="${pageContext.request.contextPath}/automations" class="mobile-bottom-link ${activeNav eq 'automations' ? 'active' : ''}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+      </svg>
+      <span>Automate</span>
+    </a>
+    <a href="${pageContext.request.contextPath}/settings" class="mobile-bottom-link ${activeNav eq 'settings' ? 'active' : ''}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.4 1.1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+      </svg>
+      <span>Settings</span>
+    </a>
+  </nav>
+</c:if>
+
+<c:if test="${not empty sessionScope.loggedInCustomer}">
+  <nav class="mobile-bottom-nav" aria-label="Customer Mobile Navigation">
+    <a href="${pageContext.request.contextPath}/customer/dashboard" class="mobile-bottom-link ${activeNav eq 'customer-dashboard' ? 'active' : ''}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/>
+        <rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>
+      </svg>
+      <span>Overview</span>
+    </a>
+    <a href="${pageContext.request.contextPath}/customer/profile" class="mobile-bottom-link ${activeNav eq 'customer-profile' ? 'active' : ''}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+      </svg>
+      <span>Profile</span>
+    </a>
+    <button type="button" class="mobile-bottom-link" data-open-command="true" aria-label="Quick Actions">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <span>Quick</span>
+    </button>
+    <button type="button" class="mobile-bottom-link" data-theme-toggle="true" aria-label="Toggle Theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/>
+      </svg>
+      <span data-theme-label="true">Dark</span>
+    </button>
+  </nav>
+</c:if>
+
+<!-- Global Command Palette Overlay (Ctrl+K) -->
+<div id="commandPaletteModal"
+     class="command-overlay"
+     aria-hidden="true"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="commandInputLabel"
+     data-portal-role="${not empty sessionScope.loggedInAdmin ? 'admin' : (not empty sessionScope.loggedInCustomer ? 'customer' : 'public')}">
+  <div class="command-dialog liquid-glass">
+    <div class="command-search-row">
+      <svg class="command-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <label id="commandInputLabel" for="commandPaletteInput" class="sr-only">Search customers or jump to commands</label>
+      <input type="text" id="commandPaletteInput" class="command-input"
+             placeholder="${not empty sessionScope.loggedInAdmin ? 'Search customers by name, email, mobile or run a command...' : 'Jump to portal pages or toggle appearance...'}"
+             autocomplete="off">
+      <button type="button" id="commandCloseBtn" class="kbd-chip" aria-label="Close command menu">ESC</button>
+    </div>
+    <div id="commandResultsContainer" class="command-results" role="listbox" aria-label="Command search results"></div>
+    <div class="command-footer">
+      <span><kbd class="kbd-chip">&uarr;&darr;</kbd> Navigate</span>
+      <span><kbd class="kbd-chip">Enter</kbd> Open</span>
+      <span><kbd class="kbd-chip">Ctrl+K</kbd> Toggle</span>
+    </div>
+  </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div id="confirmModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+  <div class="modal-dialog liquid-glass">
+    <h3 id="confirmModalTitle" class="modal-title">Confirm Action</h3>
+    <p id="confirmModalMessage" class="modal-message">Are you sure you want to proceed?</p>
+    <div class="modal-actions">
+      <button type="button" id="confirmModalCancel" class="btn btn-outline">Cancel</button>
+      <button type="button" id="confirmModalAccept" class="btn btn-danger">Confirm</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Stack -->
+<div id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+<script src="${pageContext.request.contextPath}/assets/js/nexora.js?v=20261217u"></script>
+</body>
+</html>

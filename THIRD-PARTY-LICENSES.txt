@@ -1,0 +1,33 @@
+NEXORA CRM — THIRD-PARTY SOFTWARE & RUNTIME LICENSING NOTICE
+Copyright (c) 2026 Kallu Vaishnavi. All Rights Reserved.
+
+NEXORA CRM application source code and custom assets are proprietary to
+Kallu Vaishnavi. The source build and portable Windows distribution package
+include the following third-party runtimes and libraries under their
+respective open-source licenses:
+
+1. Eclipse Temurin OpenJDK 17 (Custom JRE Runtime via jlink)
+   - Provider : Eclipse Adoptium
+   - License  : GNU General Public License, version 2, with the Classpath Exception
+   - Details  : Bundled legal notices under jre\legal\ in the portable distribution.
+
+2. Apache Tomcat 10.1.63
+   - Provider : The Apache Software Foundation
+   - License  : Apache License, Version 2.0
+   - Details  : Bundled LICENSE and NOTICE files under tomcat\ in the portable distribution.
+
+3. MySQL 8.0.46 Community Server & MySQL Connector/J 8.4.0
+   - Provider : Oracle Corporation and/or its affiliates
+   - License  : GNU General Public License, Version 2 (GPLv2)
+   - Details  : Full GNU GPLv2 text and attribution notices are included in
+                mysql\LICENSE and mysql\README inside the portable distribution.
+                This application uses MySQL Community Edition unmodified as its
+                relational database server and standard JDBC driver.
+
+4. Jakarta Standard Tag Library (JSTL 3.0 API + org.glassfish.web Implementation 3.0.1)
+   - Provider : Eclipse Foundation (EE4J)
+   - License  : Eclipse Public License 2.0 (EPL-2.0) or GPLv2 with Classpath Exception
+
+5. JUnit 4.13.2 (Test scope only; excluded from WAR & portable runtime)
+   - Provider : JUnit Team
+   - License  : Eclipse Public License 1.0 (EPL-1.0)

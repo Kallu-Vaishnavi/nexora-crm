@@ -1,0 +1,11 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<header class="auth-topbar">
+  <a href="${pageContext.request.contextPath}/login" class="auth-brand">
+    <img src="${pageContext.request.contextPath}/assets/images/nexora-logo.svg?v=20261217u" alt="NEXORA CRM">
+    <span class="auth-brand-name">NEXORA CRM</span>
+    <span class="auth-brand-tag">&middot; Liquid Intelligence</span>
+  </a>
+  <button type="button" class="btn btn-outline btn-sm" data-theme-toggle="true" aria-label="Toggle theme">
+    <span data-theme-label="true">Dark</span>
+  </button>
+</header>

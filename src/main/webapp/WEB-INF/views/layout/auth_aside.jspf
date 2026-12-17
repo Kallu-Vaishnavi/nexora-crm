@@ -1,0 +1,42 @@
+<aside class="auth-aside" aria-label="NEXORA CRM Overview">
+  <div class="auth-aside-brand">
+    <img src="${pageContext.request.contextPath}/assets/images/nexora-logo.svg?v=20261217f" alt="NEXORA CRM">
+    <div>
+      <div class="auth-aside-name">NEXORA CRM</div>
+      <div class="auth-aside-tag">Customer Relationship Suite</div>
+    </div>
+  </div>
+
+  <div class="auth-aside-hero">
+    <span class="auth-aside-eyebrow">Enterprise Workspace</span>
+    <h2>Structured customer operations, built for clarity.</h2>
+    <p>
+      Manage customer records, account status, activity history, and self-service portal access from a single MySQL-backed workspace.
+    </p>
+
+    <ul class="auth-highlights">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        <span>Role-isolated Admin Console &amp; Customer Portal</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        <span>Real-time analytics, search, filtering &amp; pagination</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        <span>PBKDF2 password hashing, CSRF &amp; session security</span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="auth-aside-foot">
+    NEXORA CRM &middot; Java 17 &middot; Jakarta EE 10 &middot; MySQL 8.0
+  </div>
+</aside>

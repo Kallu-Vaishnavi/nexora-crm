@@ -1,0 +1,36 @@
+target/
+dist/
+scripts/env.bat
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+# Build and distribution
+target/
+dist/
+build/
+
+# Local database credentials
+**/db.properties
+**/.env
+**/.env.*
+scripts/env.bat
+
+# Database files and backups
+**/mysql/data/
+**/mysql/tmp/
+**/data/
+**/*backup*.sql
+*.sql.gz
+*.ibd
+*.ibdata
+*.ib_logfile*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.pid
+
+# IDE and operating system
+.DS_Store
+Thumbs.db

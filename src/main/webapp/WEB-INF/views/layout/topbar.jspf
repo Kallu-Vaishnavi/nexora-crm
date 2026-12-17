@@ -1,0 +1,40 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<header class="topbar">
+  <div class="topbar-left">
+    <button type="button" id="mobileMenuBtn" class="btn btn-outline btn-icon mobile-menu-btn" aria-label="Toggle Navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+    <div style="min-width: 0;">
+      <h1 class="topbar-title"><c:out value="${empty pageTitle ? 'Dashboard' : pageTitle}"/></h1>
+      <div class="topbar-subtitle">NEXORA CRM &middot; Intelligent Workspace</div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    <button type="button" class="command-trigger" data-open-command="true" title="Global Search (Ctrl+K)" aria-label="Open global command search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <span class="command-trigger-text">Quick Search...</span>
+      <kbd class="kbd-chip">Ctrl+K</kbd>
+    </button>
+
+    <button type="button" class="btn btn-outline btn-sm" data-theme-toggle="true" aria-label="Toggle theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/>
+        <path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/>
+        <path d="M2 12h2"/><path d="M20 12h2"/>
+      </svg>
+      <span data-theme-label="true">Dark</span>
+    </button>
+
+    <a href="${pageContext.request.contextPath}/customers/new" class="btn btn-primary btn-sm">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+      </svg>
+      <span>Add Customer</span>
+    </a>
+  </div>
+</header>

@@ -1,0 +1,16 @@
+# NEXORA CRM Database & Initial Admin Configuration Template
+# Rename or copy this file to db.properties before building, or override via:
+#   -Dnexora.config=C:\path\to\db.properties
+#   or environment variables: NEXORA_DB_HOST, NEXORA_DB_PORT, NEXORA_DB_NAME, NEXORA_DB_USERNAME, NEXORA_DB_PASSWORD
+db.host=localhost
+db.port=3306
+db.name=nexora_crm
+db.username=root
+db.password=YOUR_MYSQL_PASSWORD
+db.auto.init=true
+
+# Optional initial administrator settings (used only when admins table is empty)
+# admin.username=admin
+# admin.full_name=NEXORA Administrator
+# admin.email=admin@nexoracrm.com
+# admin.password=CHANGE_ME

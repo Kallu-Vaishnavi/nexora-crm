@@ -1,0 +1,7 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<c:if test="${not empty flashMessage}">
+  <div class="alert ${flashType eq 'error' ? 'alert-danger' : 'alert-success'}" data-auto-dismiss="true" role="status">
+    <span><c:out value="${flashMessage}"/></span>
+    <button type="button" class="alert-close" aria-label="Dismiss message">&times;</button>
+  </div>
+</c:if>
